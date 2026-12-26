@@ -1,0 +1,7 @@
+{
+  "name": "legs-today",
+  "main": "legs-today-worker.js",
+  "compatibility_date": "2025-06-01",
+  "keep_vars": true,
+  "d1_databases": [{ "binding": "DB", "database_name": "legs" }]
+}
